@@ -5,7 +5,9 @@ format: html
 
 # Papers
 
-Lee, S., & Kim, S. (2026). Comparing Bayesian random coefficient prediction and latent interaction models for multilevel moderated mediation. Frontiers in Psychology: Quantitative Psychology and Measurement, 16: 1543330.
+Lee, S., & Kim, S. (in press). Comparing Inference Methods for Causal Mediation Analysis with Nominal Mediators: A Simulation and Empirical Study. Multivariate Behavioral Research, DOI: 10.1080/00273171.2026.2699709.
+
+Lee, S., & Kim, S. (2026). Comparing Bayesian random coefficient prediction and latent interaction models for multilevel moderated mediation. Frontiers in Psychology: Quantitative Psychology and Measurement, 16: 1543330. DOI: 10.3389/fpsyg.2025.1543330.
 
 Kim, S. (2025). The mediating role of changes in academic self-concept between growth mindset and academic achievement. Korean Educational Research Journal, 46(2), 61-85.
 
